@@ -2,7 +2,7 @@
 
 **Two letters, one sound.** A scripted Direct Instruction lesson for Year 1 on the digraph **sh**, built as a sample for **Saltbush Literacy**, a fictional values-driven Australian education organisation. It runs on the classroom screen while the teacher reads a word-for-word script on their laptop. The slide shows; the teacher says.
 
-**Live lesson:** https://amrin22.github.io/Austr-literacy/
+**Live lesson:** https://tolulope-pedro.github.io/Saltbrush-literacy-programme-for-children/
 
 ## What's inside
 
